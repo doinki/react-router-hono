@@ -1,12 +1,12 @@
 import { type Context } from 'hono';
 import {
   createRequestHandler as _createRequestHandler,
-  type AppLoadContext,
+  type RouterContextProvider,
   type ServerBuild,
 } from 'react-router';
 
 export interface GetLoadContextFunction {
-  (c: Context): Promise<AppLoadContext> | AppLoadContext;
+  (c: Context): Promise<RouterContextProvider> | RouterContextProvider;
 }
 
 export interface RequestHandler {

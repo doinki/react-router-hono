@@ -1,13 +1,26 @@
 {
   "name": "react-router-hono",
   "version": "0.1.0",
+  "keywords": [
+    "hono",
+    "react-router"
+  ],
+  "homepage": "https://github.com/doinki/react-router-hono#readme",
+  "bugs": "https://github.com/doinki/react-router-hono/issues",
   "license": "MIT",
-  "engines": {
-    "node": ">=20.0.0"
+  "author": {
+    "name": "doinki",
+    "email": "doinki94@gmail.com",
+    "url": "https://github.com/doinki"
+  },
+  "repository": {
+    "url": "git+https://github.com/doinki/react-router-hono.git"
   },
   "files": [
     "dist"
   ],
+  "type": "module",
+  "sideEffects": false,
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
   "types": "./dist/index.d.ts",
@@ -24,42 +37,39 @@
     },
     "./package.json": "./package.json"
   },
-  "packageManager": "pnpm@9.15.2",
-  "sideEffects": false,
-  "type": "module",
+  "publishConfig": {
+    "access": "public"
+  },
   "scripts": {
     "build": "tsup",
     "release": "pnpm run build && publint && changeset publish",
+    "fmt": "oxfmt",
     "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@changesets/cli": "^2.31.1",
+    "@types/node": "^22.20.1",
+    "hono": "^4.13.1",
+    "oxfmt": "^0.62.0",
+    "publint": "^0.3.23",
+    "react": "^19.2.8",
+    "react-router": "^8.3.0",
+    "tsup": "^8.5.1",
+    "typescript": "^5.9.3"
   },
   "peerDependencies": {
     "hono": "^4.0.0",
-    "react-router": "^7.0.0"
+    "react-router": "^8.0.0"
   },
-  "devDependencies": {
-    "@changesets/cli": "^2.27.11",
-    "@types/node": "^20.17.11",
-    "hono": "^4.6.16",
-    "publint": "^0.2.12",
-    "react-router": "^7.1.1",
-    "tsup": "^8.3.5",
-    "typescript": "^5.7.2"
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": "^22.22.0",
+      "onFail": "download"
+    }
   },
-  "author": {
-    "email": "doinki94@gmail.com",
-    "name": "doinki",
-    "url": "https://github.com/doinki"
+  "engines": {
+    "node": ">=22.22.0"
   },
-  "bugs": "https://github.com/doinki/react-router-hono/issues",
-  "homepage": "https://github.com/doinki/react-router-hono#readme",
-  "keywords": [
-    "react-router",
-    "hono"
-  ],
-  "repository": {
-    "url": "git+https://github.com/doinki/react-router-hono.git"
-  },
-  "publishConfig": {
-    "access": "public"
-  }
+  "packageManager": "pnpm@11.21.0"
 }
