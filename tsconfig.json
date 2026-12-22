@@ -1,13 +1,14 @@
 {
   "compilerOptions": {
     "declaration": true,
-    "esModuleInterop": true,
     "lib": ["ESNext"],
     "module": "ESNext",
     "moduleResolution": "bundler",
     "noEmit": true,
+    "outDir": "dist",
     "skipLibCheck": true,
     "strict": true,
-    "target": "ES2022"
+    "target": "es2022",
+    "types": ["node"]
   }
 }
